@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1007984715349",
+    "project_id": "docsaverapp-c6dba",
+    "storage_bucket": "docsaverapp-c6dba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007984715349:android:1fa449fcaa4238ac1ad6dc",
+        "android_client_info": {
+          "package_name": "com.docsaver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1007984715349-53577rq1f8nnl68vlr14lvietksmknlm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.docsaver",
+            "certificate_hash": "6865f37a82be90bc2a82b09991cb07668e0c33cf"
+          }
+        },
+        {
+          "client_id": "1007984715349-pj4ksbatbmr7so5v39ktm85kl2himpt6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkMhkMz-Z21qChUqxaKx5dS0-CjR7YxEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1007984715349-pj4ksbatbmr7so5v39ktm85kl2himpt6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
